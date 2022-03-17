@@ -1,0 +1,11 @@
+# Sticky Notes /
+* (Login , Register , CRUD)
+* Angular
+* HTML
+* SCSS
+* JS
+* TS
+* Bootstrap
+* JWT
+* Google login
+* API (https://sticky-notes-project.herokuapp.com/)
